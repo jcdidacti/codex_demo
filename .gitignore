@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# VS Code
+.vscode/
+
+# Docker / compose
+*.log
+
+# Environnements
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
